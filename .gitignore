@@ -1,0 +1,16 @@
+# Go
+bin/
+*.exe
+*.test
+*.out
+coverage.*
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Жергілікті құпия айнымалылар (credentials ешқашан commit-талмайды)
+.env
+.env.*
+!.env.example
